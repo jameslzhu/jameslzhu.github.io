@@ -23,8 +23,8 @@ James Zhu's personal site (www.jameszhu.io). Astro 7 static site, deployed to Gi
 - Shared patterns are `@utility` classes: `nav-link` (plain link, dims on hover)
   and `section-rule` (hairline divider).
 - `src/pages/` has one file per route. Homepage copy lives in the `index.astro`
-  frontmatter block, not the markup. Blog posts in `src/content/blog/` (schema in
-  `src/content.config.ts`); photos drop into `src/assets/photos/` and render via
+  frontmatter block, not the markup. Blog posts in `src/content/blog/` and projects in
+  `src/content/projects/` (schemas in `src/content.config.ts`); photos drop into `src/assets/photos/` and render via
   `astro:assets`.
 - Redirects in `astro.config.mjs`.
 - `compressHTML: false` is set deliberately: output stays readable in view-source,
