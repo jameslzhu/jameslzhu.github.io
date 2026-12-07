@@ -58,6 +58,10 @@ inline HTML, so links go inline with the prose.
 **Blog posts.** Add Markdown to `src/content/blog/`. Frontmatter needs `title`
 and `date`; `description` is optional. Schema lives in `src/content.config.ts`.
 
+**Projects.** Add one Markdown file per project to `src/content/projects/`.
+Frontmatter needs `title`, `description`, and `date` (sets the order, newest
+first); `url` and `repo` are optional links. `/projects` lists them.
+
 **Photos.** Drop images into `src/assets/photos/`. `photos.astro` picks them up
 and generates responsive WebP automatically.
 
